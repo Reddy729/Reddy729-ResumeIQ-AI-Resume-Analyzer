@@ -174,7 +174,7 @@ This project demonstrates:
 
 ## 👨‍💻 Author
 
-Naga Janardhan Lingala  
+Kasireddy Latchireddy
 Aspiring AI + Backend Engineer  
 
 ---
