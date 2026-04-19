@@ -175,6 +175,7 @@ This project demonstrates:
 ## 👨‍💻 Author
 
 Kasireddy Latchireddy
+
 Aspiring AI + Backend Engineer  
 
 ---
